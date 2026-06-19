@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surat Cinta - 💖 FADILLA GAMES 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-heart">💖</div>
+    <div class="loading-title">💖 FADILLA GAMES 💖</div>
+    <div class="loading-subtitle">Membuka surat cinta...</div>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="bg-hearts" id="bgHearts" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><span>💖</span> FADILLA GAMES</a>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">🏠 Beranda</a>
+        <a href="games.html">🎮 Game Bucin</a>
+        <a class="active" href="surat.html">💌 Surat Cinta</a>
+        <a href="music.html">🎵 Music</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page letter-page">
+    <section class="letter-hero reveal">
+      <span class="section-kicker">Amplop Digital Premium</span>
+      <h1>💌 Surat Cinta Buat Kamu</h1>
+      <p>Klik amplopnya pelan-pelan. Ada pesan kecil yang dibuat khusus supaya kamu merasa spesial.</p>
+
+      <div class="letter-stage">
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Buka surat cinta" aria-expanded="false">
+          <div class="envelope-flap"></div>
+          <div class="paper" id="paper">
+            <p id="letterText"></p>
+          </div>
+          <div class="envelope-pocket"></div>
+          <div class="envelope-seal">💖</div>
+        </div>
+      </div>
+
+      <p class="letter-hint">Klik amplop untuk membuka surat ❤️</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <strong>Made with ❤️ for My Special Person</strong>
+    <span>Every moment with you is my favorite memory.</span>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

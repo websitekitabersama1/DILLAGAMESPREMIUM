@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music - 💖 FADILLA GAMES 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-heart">💖</div>
+    <div class="loading-title">💖 FADILLA GAMES 💖</div>
+    <div class="loading-subtitle">Menyiapkan playlist cinta...</div>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="bg-hearts" id="bgHearts" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><span>💖</span> FADILLA GAMES</a>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">🏠 Beranda</a>
+        <a href="games.html">🎮 Game Bucin</a>
+        <a href="surat.html">💌 Surat Cinta</a>
+        <a class="active" href="music.html">🎵 Music</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page music-page">
+    <section class="music-shell reveal">
+      <aside class="music-sidebar">
+        <div class="sidebar-brand">
+          <span>💖</span>
+          <strong>FADILLA GAMES</strong>
+        </div>
+        <nav class="sidebar-nav" aria-label="Sidebar music">
+          <a href="#">Home</a>
+          <a href="#" class="active">Playlist Cinta</a>
+          <a href="#">Favorit</a>
+        </nav>
+        <div class="sidebar-note">
+          <span>✨</span>
+          <p>Playlist ini dibuat spesial buat nemenin hari-hari kamu.</p>
+        </div>
+      </aside>
+
+      <section class="player-panel">
+        <div class="now-playing">
+          <div class="cover" id="musicCover">
+            <span>💖</span>
+          </div>
+          <div class="track-meta">
+            <span class="eyebrow">Now Playing</span>
+            <h2 id="trackTitle">Pilih Lagu</h2>
+            <p id="trackArtist">FADILLA GAMES Playlist</p>
+            <div class="equalizer paused" id="equalizer" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+
+        <audio id="audioPlayer" preload="metadata"></audio>
+
+        <div class="progress-row">
+          <span id="currentTime">0:00</span>
+          <input id="progressRange" class="range" type="range" min="0" max="1000" value="0" step="1" aria-label="Progress lagu">
+          <span id="duration">0:00</span>
+        </div>
+
+        <div class="controls">
+          <button class="control-btn" id="shuffleBtn" type="button" aria-label="Shuffle">🔀</button>
+          <button class="control-btn" id="prevBtn" type="button" aria-label="Previous">⏮</button>
+          <button class="control-btn play-btn" id="playBtn" type="button" aria-label="Play">▶️</button>
+          <button class="control-btn" id="nextBtn" type="button" aria-label="Next">⏭</button>
+          <button class="control-btn" id="repeatBtn" type="button" aria-label="Repeat">🔁</button>
+        </div>
+
+        <div class="volume-row">
+          <span>🔊</span>
+          <input id="volumeRange" class="range" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume">
+        </div>
+
+        <p class="music-hint" id="musicHint">Klik lagu atau tombol play untuk mulai.</p>
+        <div class="playlist" id="playlist" aria-label="Playlist Cinta"></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <strong>Made with ❤️ for My Special Person</strong>
+    <span>Every moment with you is my favorite memory.</span>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

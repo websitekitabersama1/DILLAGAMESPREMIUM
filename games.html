@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Bucin - 💖 FADILLA GAMES 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-heart">💖</div>
+    <div class="loading-title">💖 FADILLA GAMES 💖</div>
+    <div class="loading-subtitle">Menyiapkan game bucin...</div>
+  </div>
+
+  <div class="cursor-glow" id="cursorGlow"></div>
+  <div class="bg-hearts" id="bgHearts" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><span>💖</span> FADILLA GAMES</a>
+      <button class="hamburger" id="hamburger" type="button" aria-label="Buka menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">🏠 Beranda</a>
+        <a class="active" href="games.html">🎮 Game Bucin</a>
+        <a href="surat.html">💌 Surat Cinta</a>
+        <a href="music.html">🎵 Music</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page games-page">
+    <section class="page-title reveal">
+      <span class="section-kicker">Game Bucin</span>
+      <h1>🎮 Mainan Cinta Buat Kamu</h1>
+      <p>Enggak pakai foto, gambar, atau ilustrasi. Yang ada cuma hati, emoji, animasi, dan bucin level premium.</p>
+    </section>
+
+    <div class="games-layout">
+      <section class="game-card reveal" id="cocokGame">
+      <div class="game-top">
+        <div class="game-icon">💘</div>
+        <div>
+          <h2>💘 Cocok Gak Nih?</h2>
+          <p>Pertanyaan: Siapa yang paling manis?</p>
+        </div>
+      </div>
+      <div class="choice-row">
+        <button class="choice-btn" type="button" data-choice="aku">Aku</button>
+        <button class="choice-btn" type="button" data-choice="kamu">Kamu</button>
+      </div>
+      <p class="game-result" id="cocokResult"></p>
+    </section>
+
+    <section class="game-card reveal" id="percentGame">
+      <div class="game-top">
+        <div class="game-icon">💞</div>
+        <div>
+          <h2>💞 Penghitung Persen Pasangan</h2>
+          <p>Masukkan nama kamu dan nama pasangan, lalu klik Hitung Skor Cinta.</p>
+        </div>
+      </div>
+      <div class="percent-box">
+        <div class="percent-inputs">
+          <label>
+            <span>Nama Kamu</span>
+            <input id="yourName" class="love-input" type="text" maxlength="24" placeholder="Contoh: Fadilla">
+          </label>
+          <label>
+            <span>Nama Pasangan</span>
+            <input id="partnerName" class="love-input" type="text" maxlength="24" placeholder="Contoh: Sayang">
+          </label>
+        </div>
+        <div class="percent-display">
+          <span id="percentValue">--</span><small>%</small>
+        </div>
+        <div class="percent-meter">
+          <div class="percent-fill" id="percentFill"></div>
+        </div>
+        <p class="game-result" id="percentMessage">Isi kedua nama dulu ya ❤️</p>
+        <div class="game-actions percent-actions">
+          <button class="btn btn-primary" type="button" id="calculatePercent">Hitung Skor Cinta</button>
+          <button class="btn btn-ghost" type="button" id="resetPercent">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="game-card reveal" id="quizGame">
+      <div class="game-top">
+        <div class="game-icon">💕</div>
+        <div>
+          <h2>💕 Rakit Kata Sayang</h2>
+          <p>Susun huruf yang berantakan menjadi kata romantis. Klik huruf untuk memindahkannya ke jawaban.</p>
+        </div>
+      </div>
+      <div class="scramble-box">
+        <div class="scramble-progress"><span id="scrambleIndex">1</span>/6</div>
+        <h3 id="scrambleClue"></h3>
+        <p class="scramble-label">Huruf Acak</p>
+        <div class="scramble-letters" id="scrambleLetters"></div>
+        <p class="scramble-label">Susunan Jawaban</p>
+        <div class="scramble-answer" id="scrambleAnswer"></div>
+        <p class="game-result" id="scrambleFeedback"></p>
+        <div class="game-actions scramble-actions">
+          <button class="btn btn-primary" type="button" id="checkScramble">Cek Susunan</button>
+          <button class="btn btn-secondary" type="button" id="nextScramble" hidden>Kata Berikutnya</button>
+          <button class="btn btn-ghost" type="button" id="shuffleScramble">Acak Huruf</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="game-card reveal" id="findLetterGame">
+      <div class="game-top">
+        <div class="game-icon">💌</div>
+        <div>
+          <h2>💌 Cari Surat Cinta</h2>
+          <p>Temukan satu kartu yang berisi Surat Cinta Rahasia dari 12 kartu tertutup.</p>
+        </div>
+      </div>
+      <div class="letter-grid" id="letterCards"></div>
+      <p class="game-result" id="findLetterResult"></p>
+      <button class="btn btn-ghost" type="button" id="resetFindLetter">Acak Ulang Kartu</button>
+    </section>
+
+    <section class="game-card reveal" id="catchHeartGame">
+      <div class="game-top">
+        <div class="game-icon">💓</div>
+        <div>
+          <h2>💓 Tangkap Hati</h2>
+          <p>Tangkap hati yang jatuh selama 30 detik. Raih minimal 15 hati untuk menang.</p>
+        </div>
+      </div>
+      <div class="catch-hud">
+        <div><span id="catchScore">0</span><small>Skor</small></div>
+        <div><span id="catchTime">30</span><small>Detik</small></div>
+      </div>
+      <div class="game-actions catch-actions">
+        <button class="btn btn-primary" type="button" id="startCatch">Mulai Tangkap Hati</button>
+      </div>
+      <div class="catch-field" id="catchField">
+        <div class="catch-basket" id="catchBasket" aria-hidden="true">❤️</div>
+      </div>
+      <p class="game-result" id="catchResult"></p>
+    </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <strong>Made with ❤️ for My Special Person</strong>
+    <span>Every moment with you is my favorite memory.</span>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
